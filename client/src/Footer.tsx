@@ -12,6 +12,8 @@ export default function Footer() {
                     <div>
                         <address>
                             <p>Made by SOILIHI Kyllian - SKY Web Developer</p>
+                            <br />
+                            <p>Contact Information :</p>
                             <p>Email: soilihi.kyllian@gmail.com</p>
                             <p>Téléphone: 06 79 42 20 01</p>
                             <p>Adresse: 12345 Je Te Dis Pas,<br /> 207 Nosy Be <br /> Madagascar</p>
