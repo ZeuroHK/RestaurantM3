@@ -4,10 +4,10 @@
 ```cd client``` -->
 ```npm init```  -->
 ```npm install``` -->
-```npm run dev -- --host``` -->
+```npm run dev -- --host```
 
 # Server
 ```cd server``` -->
 ```npm init``` -->
 ```npm install``` -->
-```npm run dev``` -->
+```npm run dev```
