@@ -17,6 +17,10 @@ export default function Footer() {
                             <p>Email: soilihi.kyllian@gmail.com</p>
                             <p>Téléphone: 06 79 42 20 01</p>
                             <p>Adresse: 12345 Je Te Dis Pas,<br /> 207 Nosy Be <br /> Madagascar</p>
+                            <h6>CGU</h6>
+                            <h6>MENTIONS LEGALES</h6>
+                            <br />
+                            <p>© 2026 M3 Restaurant. All rights reserved.</p>
                         </address>
                     </div>
                 </div>
