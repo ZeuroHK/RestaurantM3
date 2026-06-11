@@ -8,7 +8,7 @@ const NousContacter = () => {
     const recommandations: number = 95;
     const victoires: number = 956;
 
-    const [messageBackend, setMessageBackend] = useState<string>('Chargement du message, Veuillez patienter...');
+    const [messageBackend, setMessageBackend] = useState<string>('Le backend n\'a pas répondu...');
 
     useEffect(() => {
         testerConnexion().then(data => setMessageBackend(data.message));
