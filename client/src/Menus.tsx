@@ -112,6 +112,7 @@ const Menus = () => {
                                     }
                                 </div>
                             </div>
+                            <button>Ajouter au panier</button>
                         </div>
                     </div>
                 </div>

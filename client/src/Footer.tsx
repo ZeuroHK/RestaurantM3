@@ -14,11 +14,15 @@ export default function Footer() {
                             <p>Made by SOILIHI Kyllian - SKY Web Developer</p>
                             <br />
                             <p>Contact Information :</p>
-                            <p>Email: soilihi.kyllian@gmail.com</p>
+                            <p>Email: contact@sky-webdeveloper.com</p>
                             <p>Téléphone: 06 79 42 20 01</p>
-                            <p>Adresse: 12345 Je Te Dis Pas,<br /> 207 Nosy Be <br /> Madagascar</p>
-                            <h6>CGU</h6>
-                            <h6>MENTIONS LEGALES</h6>
+                            <p>Adresse: Rue Passot,<br /> 207 Nosy Be <br /> Madagascar</p>
+                            <br />
+                            <button>CGU</button>
+                            <br />
+                            <br />
+                            <button>MENTIONS LEGALES</button>
+                            <br />
                             <br />
                             <p>© 2026 M3 Restaurant. All rights reserved.</p>
                         </address>

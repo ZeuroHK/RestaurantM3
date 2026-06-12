@@ -110,6 +110,7 @@ const Boissons = () => {
                                         : <span className="allergen-chip">Aucun allergène</span>
                                     }
                                 </div>
+                                <button>Ajouter au panier</button>
                             </div>
                         </div>
                     </div>
