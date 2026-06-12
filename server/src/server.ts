@@ -11,12 +11,12 @@ app.use(express.json());
 app.use(cors());
 
 app.get('/api/test', (req, res) => {
-    res.json({ message: 'Assalamu 3aleykum depuis le backend akhi !' });
+    res.json({ message: 'Nous sommes la pour vous aider !' });
 });
 
 app.listen(PORT, () => {
     console.log(`
-🚀 Serveur lancé bebew !
+🚀 Serveur lancé mon ami !
    Local    : http://localhost:${PORT}
    Test API : http://localhost:${PORT}/api/test
   `);
