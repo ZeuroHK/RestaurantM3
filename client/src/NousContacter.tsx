@@ -5,8 +5,8 @@ import terrasse from "./assets/images/vueTerasseM3.jpeg";
 
 const NousContacter = () => {
 
-    const recommandations: number = 95;
-    const victoires: number = 956;
+    const recommandations: number = 956;
+    const avis: number = 4;
 
     const [messageBackend, setMessageBackend] = useState<string>('Le backend n\'a pas répondu...');
 
@@ -30,7 +30,7 @@ const NousContacter = () => {
                     Email : m_telonosybe@m-telo.com <br />
                     Facebook : <a href="https://www.facebook.com/M3" target="_blank" rel="noopener noreferrer">M3Restaurant</a>
                     <br /><br />
-                    <em>Message du backend : <b style={{ color: "rgb(255, 200, 0)" }}>{messageBackend}</b></em>
+                    <em>Des questions ? <b style={{ color: "rgb(255, 200, 0)" }}>{messageBackend}</b></em>
                 </p>
                 <div className="chef-detail">
                     <div>
@@ -45,12 +45,12 @@ const NousContacter = () => {
                     <div>
                         <i className="fa-solid fa-hand-peace"></i>
                         <h4>{recommandations}</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur.</p>
+                        <p>Visites par semaine</p>
                     </div>
                     <div>
-                        <i className="fa-solid fa-trophy"></i>
-                        <h4>{victoires}</h4>
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing.</p>
+                        <i className="fa-solid fa-star"></i>
+                        <h4>{avis}</h4>
+                        <p>étoiles de moyenne sur Google</p>
                     </div>
                 </div>
             </div>
