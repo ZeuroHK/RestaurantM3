@@ -6,89 +6,111 @@ datasource db {
   provider = "mysql"
 }
 
+// ─────────────────────────────────────────
+// USERS
+// ─────────────────────────────────────────
+
 model User {
   id        Int      @id @default(autoincrement())
   email     String   @unique
   name      String?
   password  String
+  role      Role     @default(USER)
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  cart      Cart?
-  orders    Order[]
+  cart   Cart?
+  orders Order[]
 }
+
+enum Role {
+  USER
+  ADMIN
+}
+
+// ─────────────────────────────────────────
+// MENU
+// ─────────────────────────────────────────
 
 model Category {
   id        Int        @id @default(autoincrement())
   name      String     @unique
-  Menu_Items Menu_Item[]
+  menuItems MenuItem[]
 }
 
-model Menu_Item {
-  id          Int      @id @default(autoincrement())
-  name        String
-  desc        String   @db.Text
-  price       Int
-  img         String
-  tag         String
-  allergens   Json
-  createdAt   DateTime @default(now())
+model MenuItem {
+  id         Int      @id @default(autoincrement())
+  name       String
+  desc       String   @db.Text
+  price      Int
+  imgUrl     String
+  tag        String
+  allergens  Json
+  available  Boolean  @default(true)
+  createdAt  DateTime @default(now())
+  categoryId Int
 
-  categoryId  Int
-  category    Category    @relation(fields: [categoryId], references: [id])
-
-  Cart_Items   Cart_Item[]
-  Order_Items  Order_Item[]
+  category   Category    @relation(fields: [categoryId], references: [id])
+  cartItems  CartItem[]
+  orderItems OrderItem[]
 }
+
+// ─────────────────────────────────────────
+// CART
+// ─────────────────────────────────────────
 
 model Cart {
-  id        Int        @id @default(autoincrement())
-  createdAt DateTime   @default(now())
-  updatedAt DateTime   @updatedAt
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  userId    Int      @unique
 
-  userId    Int        @unique
-  user      User       @relation(fields: [userId], references: [id])
-
-  items     Cart_Item[]
+  user  User       @relation(fields: [userId], references: [id])
+  items CartItem[]
 }
 
-model Cart_Item {
-  id         Int      @id @default(autoincrement())
-  quantity   Int      @default(1)
-
+model CartItem {
+  id         Int @id @default(autoincrement())
+  quantity   Int @default(1)
   cartId     Int
-  cart       Cart     @relation(fields: [cartId], references: [id])
+  menuItemId Int
 
-  Menu_ItemId Int
-  Menu_Item   Menu_Item @relation(fields: [Menu_ItemId], references: [id])
+  cart     Cart     @relation(fields: [cartId], references: [id])
+  menuItem MenuItem @relation(fields: [menuItemId], references: [id])
 
-  @@unique([cartId, Menu_ItemId])
+  @@unique([cartId, menuItemId])
 }
+
+// ─────────────────────────────────────────
+// ORDERS
+// ─────────────────────────────────────────
 
 model Order {
   id        Int         @id @default(autoincrement())
   total     Int
   status    OrderStatus @default(PENDING)
   createdAt DateTime    @default(now())
-
   userId    Int
-  user      User        @relation(fields: [userId], references: [id])
 
-  items     Order_Item[]
-  payment   Payment?
+  user    User        @relation(fields: [userId], references: [id])
+  items   OrderItem[]
+  payment Payment?
 }
 
-model Order_Item {
-  id         Int      @id @default(autoincrement())
+model OrderItem {
+  id         Int @id @default(autoincrement())
   quantity   Int
   unitPrice  Int
-
   orderId    Int
-  order      Order    @relation(fields: [orderId], references: [id])
+  menuItemId Int
 
-  Menu_ItemId Int
-  Menu_Item   Menu_Item @relation(fields: [Menu_ItemId], references: [id])
+  order    Order    @relation(fields: [orderId], references: [id])
+  menuItem MenuItem @relation(fields: [menuItemId], references: [id])
 }
+
+// ─────────────────────────────────────────
+// PAYMENT
+// ─────────────────────────────────────────
 
 model Payment {
   id            Int           @id @default(autoincrement())
@@ -97,10 +119,14 @@ model Payment {
   status        PaymentStatus @default(PENDING)
   transactionId String?
   createdAt     DateTime      @default(now())
-
   orderId       Int           @unique
-  order         Order         @relation(fields: [orderId], references: [id])
+
+  order Order @relation(fields: [orderId], references: [id])
 }
+
+// ─────────────────────────────────────────
+// ENUMS
+// ─────────────────────────────────────────
 
 enum OrderStatus {
   PENDING
