@@ -24,7 +24,7 @@ export default function Footer() {
                             <button>MENTIONS LEGALES</button>
                             <br />
                             <br />
-                            <p>© 2026 M3 Restaurant. All rights reserved.</p>
+                            <p>© 2026 M3 Restaurant. Tous droits réservés.</p>
                         </address>
                     </div>
                 </div>

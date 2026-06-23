@@ -4,6 +4,7 @@ interface TestResponse {
     message: string;
 }
 
+// api/test pour tester la connexion avec le backend
 export async function testerConnexion(): Promise<TestResponse> {
     try {
         const res = await fetch(`${BASE_URL}/api/test`);
