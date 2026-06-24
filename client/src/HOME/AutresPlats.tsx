@@ -23,7 +23,7 @@ const AutresPlats = () => {
     <div className="main_slide3">
       <div className="fav-head">
         <h3>Parmi Les Plus <span>Appréciés</span></h3>
-        <p>Lorem ipsum, dolor sit amet...</p>
+        <p>"Des plats savoureux et généreux, parmi les plus appréciés de Nosy Be.Des plats savoureux et généreux, parmi les plus appréciés de Nosy Be.</p>
       </div>
       <div className="fav-menus">
         {plats.map(dish => (
