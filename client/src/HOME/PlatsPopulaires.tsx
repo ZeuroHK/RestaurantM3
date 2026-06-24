@@ -23,21 +23,21 @@ const PlatsPopulaires = ({ reference }: PlatsPopulairesProps) => {
             id: 1,
             titre: "Samboussas",
             img: samboussasImg,
-            desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, ab.",
+            desc: "Un triangle de pâte croustillante doré à souhait, garni d'une farce savoureuse épicée — parfait pour grignoter.",
             styleBouton: "btn_blanc"
         },
         {
             id: 2,
             titre: "Pakopako",
             img: pakopakoImg,
-            desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, ab.",
+            desc: "Une galette de pain croustillante à la mie moelleuse, dorée et savoureuse — parfaite pour accompagner ou garnir à volonté.",
             styleBouton: "btn_orange"
         },
         {
             id: 3,
             titre: "Brochettes",
             img: brochettesImg,
-            desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, ab.",
+            desc: "Des brochettes de viande grillée, parfumées et savoureuses — idéales pour un repas convivial.",
             styleBouton: "btn_blanc"
         }
     ];

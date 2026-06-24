@@ -39,6 +39,7 @@ const Paiement = () => {
     };
 
     if (confirmed) {
+        window.scrollTo({ top: 0 });
         return (
             <div className="paiement-page">
                 <div className="success-screen">
@@ -53,6 +54,9 @@ const Paiement = () => {
                     <p className="success-ref">
                         N° commande : <span>#M3-20241</span>
                     </p>
+                    <button className="success-btn" onClick={() => window.location.href = '/'}>
+                        Retour à l'accueil
+                    </button>
                 </div>
             </div>
         );

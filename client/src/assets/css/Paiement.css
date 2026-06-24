@@ -256,6 +256,28 @@
     background: rgba(255, 200, 0, 0.7);
 }
 
+.success-btn {
+    width: 30vw;
+    padding: 13px;
+    margin-top: 1rem;
+    background: rgb(255, 200, 0);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.success-btn:hover {
+    background: rgba(255, 200, 0, 0.7);
+}
+
 .secure-note {
     display: flex;
     align-items: center;
@@ -268,6 +290,8 @@
 
 /* ── Succès ── */
 .success-screen {
+    margin-top: 10vh;
+    margin-bottom: 15vh;
     display: flex;
     flex-direction: column;
     align-items: center;

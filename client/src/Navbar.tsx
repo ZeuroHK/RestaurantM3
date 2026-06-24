@@ -30,7 +30,7 @@ const Navbar = () => {
                     style={{ right: isMenuOpen ? '0' : '-100%', transition: '0.3s' }}>
                     <div className="account">
                         <ul>
-                            <Link to="/panier"><li><i className="fa-solid fa-basket-shopping"></i></li></Link>
+                            <Link to="/panier"><li onClick={() => setIsMenuOpen(false)}><i className="fa-solid fa-basket-shopping"></i></li></Link>
                             <div className="search" style={{ display: 'flex' }}>
                                 <input type="search" placeholder="Rechercher..." autoFocus value={searchQuery} onChange={handleSearch} />
                                 <i onClick={() => setIsMenuOpen(false)} className="fa-solid fa-magnifying-glass srchicon"></i>

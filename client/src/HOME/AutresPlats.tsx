@@ -12,9 +12,9 @@ type Plat = {
 }
 
 const plats: Plat[] = [
-  { id: 1, name: "Bananes Plantains - Poulet", price: "14 025.00 Ar", desc: "lorem ipsum dolor sit amet consectetur adipiscing elit", img: AllocoPoulet },
+  { id: 1, name: "Bananes Plantains - Poulet", price: "14 025.00 Ar", desc: "Un triangle de pâte croustillante doré à souhait, garni d'une farce savoureuse épicée — parfait pour grignoter.", img: AllocoPoulet },
   { id: 2, name: "Samboussa - Viande", price: "1 300.00 Ar", desc: "Un met croustillant fourré à la viande hachée ! Prix à l'unité.", img: SamboussViande },
-  { id: 3, name: "Granite - Ananas Coco", price: "3 000.00 Ar", desc: "lorem ipsum dolor sit amet consectetur adipiscing elit", img: GrAnanasCoco },
+  { id: 3, name: "Granite - Ananas Coco", price: "3 000.00 Ar", desc: "Un sorbet granuleux et rafraîchissant, préparé à base de jus de fruits glacé — idéal pour se désaltérer sous le soleil de Nosy Be.", img: GrAnanasCoco },
   { id: 4, name: "Nem - Poulet", price: "1 500.00 Ar", desc: "Un roulé croustillant, au poulet et légumes ! Prix à l'unité.", img: NemsPoulet },
 ];
 

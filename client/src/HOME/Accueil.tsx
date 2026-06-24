@@ -38,9 +38,11 @@ const Accueil = ({ onActionNousTrouver, onActionPlatspop }: AccueilProps) => {
                                 src={M3SansFond} alt="Logo M3" />!</h1>
                             <br />
                             <h6>Malaky, Matsiro, Madio !</h6>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut quo dolorum sequi recusandae
-                                rerum, neque doloremque? Voluptatum soluta sequi fugiat illo, facilis debitis earum vel
-                                eveniet veniam aliquid quas? Nesciunt.</p>
+                            <p>Niché au cœur de Nosy Be, M3 est bien plus qu'un snack :
+                                c'est un lieu de vie où les saveurs du monde se retrouvent
+                                dans une ambiance chaleureuse et décontractée.
+                                Installez-vous en terrasse, laissez la brise de l'île vous accompagner
+                                et laissez-vous tenter par nos plats aux influences variées.</p>
                             <button onClick={onActionNousTrouver} className="btn_orange">
                                 Nous Trouver <i className="fa-solid fa-arrow-right-long"></i>
                             </button>

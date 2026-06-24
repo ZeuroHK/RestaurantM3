@@ -17,21 +17,21 @@ const PqNous = () => {
             id: 1,
             name: "Malaky :",
             label: "Un service rapide",
-            desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias modi cum voluptatem ut! Veritatis repellat vel esse nostrum, quod provident?",
+            desc: "Des plats servis sans attendre — chez M3, la rapidité du service est aussi au menu.",
             icon: logoRapide
         },
         {
             id: 2,
             name: "Matsiro :",
             label: "Un goût de qualité",
-            desc: "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima expedita culpa beatae libero harum tenetur explicabo laboriosam magnam pariatur quidem!",
+            desc: "Des plats savoureux et généreux — chez M3, la qualité est dans chaque assiette.",
             icon: logoBon
         },
         {
             id: 3,
             name: "Madio :",
             label: "Une hygiène irréprochable",
-            desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, quas est! Minima veniam hic officiis? Quos dolor ea laboriosam ipsa.",
+            desc: "Un cadre soigné et une présentation nette — chez M3, propreté et soin du service font partie de l'expérience.",
             icon: logoPropre
         }
     ];
