@@ -1,18 +1,10 @@
-import { useState, useEffect } from "react";
-import { testerConnexion } from "./api";
 import logoTransparent from "./assets/images/NewLogo M3-Photoroom.png";
 import terrasse from "./assets/images/vueTerasseM3.jpeg";
 
 const NousContacter = () => {
 
     const recommandations: number = 956;
-    const avis: number = 4;
-
-    const [messageBackend, setMessageBackend] = useState<string>('Le backend n\'a pas répondu...');
-
-    useEffect(() => {
-        testerConnexion().then(data => setMessageBackend(data.message));
-    }, []);
+    const avis: number = 3.5;
 
     return (
         <div className="main_slide4">
@@ -29,8 +21,6 @@ const NousContacter = () => {
                     Tèl : 01 23 45 67 89 <br />
                     Email : m_telonosybe@m-telo.com <br />
                     Facebook : <a href="https://www.facebook.com/M3" target="_blank" rel="noopener noreferrer">M3Restaurant</a>
-                    <br /><br />
-                    <em>Des questions ? <b style={{ color: "rgb(255, 200, 0)" }}>{messageBackend}</b></em>
                 </p>
                 <div className="chef-detail">
                     <div>
